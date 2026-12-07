@@ -1,0 +1,1 @@
+Misbah Calendar 2027 Android Studio starter project. The supplied 12-page PDF is bundled for offline viewing. See README.md for build and annual update setup.

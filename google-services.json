@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "374292783507",
+    "project_id": "misbah-calendar",
+    "storage_bucket": "misbah-calendar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:374292783507:android:343f35aecdca2e56414866",
+        "android_client_info": {
+          "package_name": "com.misbahcalendar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjKxSm-j4WqDfCDvJ4O02d-X2ywRD4vIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
